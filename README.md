@@ -16,3 +16,6 @@ The macros/ subdirectory contains macros used in compiling the tree:
 The cargo/ subdirectory contains cargo plugins that have been helpful to us:
 - [cargo-mk](./cargo/cargo-mk/README.md) is a simple monoworkspace build
   orchestrator that supports multi-architecture builds and full-tree builds.
+
+I receive an overwhelming amount of spam. Please feel free to open issues and
+discussions on Github, and I will respond as I am able.

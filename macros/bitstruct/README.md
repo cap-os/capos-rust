@@ -182,3 +182,8 @@ text very quickly. Bitstruct can be used that way, but it is designed with a
 better localized approach in mind. Ironically the result was simpler to
 implement; once the `bitsruct!` macro has expanded its structure, the result is a
 valid Rust structure with an `impl` block.
+
+# Feedback
+
+I receive an overwhelming amount of spam. Please feel free to open issues and
+discussions on Github, and I will respond as I am able.
